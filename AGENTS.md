@@ -67,3 +67,12 @@ To save an idea or note for me, write one new file to `Inbox/` in my Obsidian va
 - Name it `YYYY-MM-DD <short title>.md`.
 - Start with the front matter `created: YYYY-MM-DD`. Then write the idea in my words and one last line that names the repository it came from.
 - Touch only that one new file in the vault.
+
+## Project tracker
+
+Project notes in the vault's `Notes/` folder carry the properties `repository`, `status` (`idea`, `active`, `paused`, `done`, or `abandoned`), and `next` (one sentence: the next concrete step).
+
+After you finish work in a repository whose `origin` is under `github.com/marekh19/`, find its note with `rg -l "^repository: .*marekh19/<repo>" <vault>/Notes`.
+
+- If a note matches, propose a new `next` value, and a new `status` if it changed. Change only these two properties, and only after I confirm. This is the one exception to the Vault inbox rule about touching a single file.
+- If no note matches, do nothing.
