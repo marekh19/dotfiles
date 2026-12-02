@@ -15,7 +15,6 @@ brew "git-delta"        # Git diff pager
 brew "go"               # Go language
 brew "gopls"            # Go language server
 brew "go-task"          # Taskfile runner
-brew "herdr"            # agent multiplexer
 brew "hunk"             # diff viewer for agent changes
 brew "jq"               # JSON processor
 brew "just"             # command runner
@@ -56,10 +55,8 @@ if OS.mac?
   brew "gcc"             # GNU compilers
   brew "gnupg"           # GPG encryption
   brew "htop"            # process viewer
-  brew "k6"              # load testing
   brew "librsvg"         # SVG rendering
   brew "mkcert"          # local HTTPS certificates
-  brew "mongosh"         # MongoDB shell
   brew "openjdk"         # Java language
   brew "poppler"         # PDF tools
   brew "rsync"           # file sync
@@ -72,15 +69,12 @@ if OS.mac?
   cask "bitwarden"                      # password manager
   cask "codex"                          # OpenAI coding agent
   cask "steipete/tap/codexbar", trusted: true  # AI usage in menu bar
-  cask "dbeaver-community"              # database GUI
   cask "discord"                        # chat
   cask "figma"                          # design tool
   cask "font-atkinson-hyperlegible"     # readable sans font
   cask "font-geist-mono"                # Vercel mono font
   cask "font-jetbrains-mono"            # terminal font
   cask "font-literata"                  # Serif font for easy reading
-  cask "font-maple-mono"                # rounded mono font
-  cask "font-monaspace"                 # GitHub mono fonts
   cask "font-symbols-only-nerd-font"    # Nerd Font icons
   cask "ghostty"                        # terminal
   cask "grammarly-desktop"              # grammar checker
@@ -103,7 +97,6 @@ end
 
 if OS.linux?
   brew "bubblewrap"  # sandboxing, Linux only
-  brew "ollama"      # local LLMs
   brew "imagemagick" # image tool
   brew "tailscale"   # VPN
 end
