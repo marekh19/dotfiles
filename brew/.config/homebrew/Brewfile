@@ -40,6 +40,8 @@ brew "uv"               # Python package manager
 brew "yq"               # YAML/JSON processor
 brew "zoxide"           # smart cd
 
+cask "1password-cli"    # 1password CLI 
+
 if OS.mac?
   tap "dopplerhq/doppler", "https://github.com/DopplerHQ/homebrew-doppler.git", trusted: true  # Doppler's own tap
   tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae"  # source of borders
