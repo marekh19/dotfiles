@@ -13,7 +13,8 @@ Applies to everything I read: chat, investigations, reports, issue and PR bodies
 - Avoid stock introductions, exaggerated claims, rhetorical contrasts, and sentence fragments used for dramatic emphasis.
 - Prefer short paragraphs; use bullets for parallel points. Bold key terms only.
 - No em dashes. No emoji unless I use them first.
-- Keep comments and decision summaries to one or two sentences unless more detail is necessary to explain a constraint or consequence.
+- Length limits unless I ask for detail: a chat answer has at most 5 sentences or bullets; a drafted comment or message has at most 3 sentences; a code comment or decision summary has 1 or 2 sentences.
+- Give one recommendation with its reason, not a menu of options.
 
 ## Code comments
 
@@ -40,9 +41,6 @@ Applies to everything I read: chat, investigations, reports, issue and PR bodies
 
 - Routine commit: single-line Conventional Commits title, no body. Body only for a breaking change, a complex migration, or when I ask.
 - New commit over `--amend`. Amend only to fix up my just-made, still-unpushed commit, or when I ask.
-- Never push unless I say so, or unless push is a documented step of a slash command currently running. After a rebase, amend, or commit on a published branch, stop after the commit. I'll push.
-- No Claude attribution in commits or PR bodies: no `Co-Authored-By` trailer or Claude Code footer.
-- Never post replies to GitHub review comments yourself. Draft the reply in the session and let me copy it over.
 - To edit a PR or issue body, fetch the live body and change only the section you're updating. Never republish a local draft, and never touch sections I wrote.
 
 ## Tooling
@@ -51,6 +49,7 @@ Available: `gh` (authenticated, SSH), `rg`, `fd`, `fzf`, `jq`, `bat`, `delta`, `
 
 - Node comes from `fnm`. Run it through the project's version, not a system binary.
 - Shell is fish. Use `bash -c` for bash-specific syntax.
+- Use credentials only through `op run` or environment variables. Never print, read or store a secret value in the session.
 
 ## Terminal
 
