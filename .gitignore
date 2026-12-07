@@ -18,15 +18,6 @@ fish/.config/fish/conf.d/fish_frozen_theme.fish
 **/lazygit/state.yml
 **/lazygit/github_pull_requests.json
 
-# herdr runtime/cache state (config.toml stays tracked)
-herdr/.config/herdr/*.log
-herdr/.config/herdr/session.json
-herdr/.config/herdr/session-snapshots/
-herdr/.config/herdr/release-notes.json
-herdr/.config/herdr/plugins.json
-herdr/.config/herdr/.plugins.lock
-herdr/.config/herdr/plugins/
-
 # Herdr app: files the app writes into every mod folder
 herdr-app/.config/herdr-app/mods/*/jsconfig.json
 herdr-app/.config/herdr-app/mods/*/*.d.ts

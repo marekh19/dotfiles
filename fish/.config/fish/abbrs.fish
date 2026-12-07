@@ -34,12 +34,6 @@ abbr --add gfa 'git fetch --prune --all'
 abbr --add gpl 'git pull'
 abbr --add gl 'git log'
 
-# Herdr
-abbr --add hd herdr # launch / attach persistent session
-abbr --add hdls 'herdr session list' # list sessions
-abbr --add hdks 'herdr server stop' # stop server (kills all sessions)
-abbr --add hdu 'herdr update'
-
 # Brew
 abbr --add bbi 'brew bundle install'
 abbr --add bbc 'brew bundle check --verbose'

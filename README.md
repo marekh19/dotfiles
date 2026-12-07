@@ -8,7 +8,7 @@ My personal dotfiles managed with [GNU Stow](https://www.gnu.org/software/stow/)
 
 - **Shell:** [Fish](https://fishshell.com/) + [Starship](https://starship.rs/) prompt
 - **Terminal:** [Ghostty](https://ghostty.org/)
-- **Multiplexer:** [herdr](https://herdr.dev/)
+- **Multiplexer:** [Herdr app](https://herdr.dev/)
 - **Editor:** [Neovim](https://neovim.io/) (LazyVim)
 - **WM:** [AeroSpace](https://github.com/nikitabobko/AeroSpace)
 - **Theme:** [meowsoot](https://github.com/marekh19/meowsoot.nvim) - my own creation
@@ -30,14 +30,11 @@ directory. Then install the packages and symlink any config with `stow`:
 ```sh
 cd ~/dotfiles
 brew bundle install --file=brew/.config/homebrew/Brewfile  # also installs stow
-stow bat brew fish fzf ghostty git herdr lazygit nvim starship  # …or any other package
+stow bat brew fish fzf ghostty git lazygit nvim starship  # …or any other package
 stow --no-folding herdr-app  # see "Before you stow"
 
 # bat and Delta: compile the bat themes (rerun after adding a .tmTheme)
 bat cache --build
-
-# herdr: install the Neovim navigation plugin
-herdr plugin install paulbkim-dev/vim-herdr-navigation
 ```
 
 ### Before you stow
@@ -57,7 +54,7 @@ your home directory, for example `~/.config/herdr-app`:
   conflict and changes nothing. Move that file away and run stow again.
 - **The folder does not exist:** stow links the whole folder to the repo, so
   every file the app writes there later lands in `~/dotfiles`. `.gitignore`
-  excludes the known runtime files of Fish, Neovim, Lazygit and herdr.
+  excludes the known runtime files of Fish, Neovim and Lazygit.
 
 The Herdr app writes its data, telemetry and caches into its config folder.
 Always stow it with `--no-folding`, so that stow creates real folders and links
@@ -135,7 +132,7 @@ each tool:
 | Neovim | Colorscheme `<name>` from an installed plugin | `THEME_NVIM` |
 | Herdr app | `herdr-app/.config/herdr-app/themes/<name>.json` | `theme` in `herdr-app/.config/herdr-app/settings.json`. A theme chosen in the app's Settings overrides it |
 
-herdr, Starship and Yazi use the terminal colors and need nothing.
+Starship and Yazi use the terminal colors and need nothing.
 
 The two generated files exist because Ghostty and Git cannot read environment
 variables. Git ignores them. A tool without a file for the theme keeps its

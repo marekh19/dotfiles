@@ -57,6 +57,5 @@ Available: `gh` (authenticated, SSH), `rg`, `fd`, `fzf`, `jq`, `bat`, `delta`, `
 
 Check which multiplexer you run in before any task that involves herdr or another terminal: workspaces, spaces, tabs, panes or splits; running a command, server or agent in another terminal; reading its output or screen; sending it text or keys; waiting for its output or agent status; closing it; or changing layouts, keys or mods.
 
-- `HERDR_ENV=1`: the `herdr` terminal multiplexer. Use the `herdr` skill.
-- `HC_TERMINAL_ID` set: the Herdr app. For panes, tabs and splits, run `herdr-app --skill`. To start, read, send to, wait on or close terminals and agents, run `hc --skill`. To change layouts, keys or mods, read `~/.config/herdr-app/AGENTS.md`.
+- `HC_TERMINAL_ID` set: the Herdr app. For panes, tabs and splits, run `herdr-app --skill`. To start, read, send to, wait on or close terminals and agents, run `hc --skill`. To change layouts, keys or mods, read `~/.config/herdr-app/AGENTS.md`. `herdr-app` and that file exist only on the MacBook, which runs the app. On a headless machine, use only `hc`.
 - Neither: ask me. Don't fall back to Ghostty or tmux.
