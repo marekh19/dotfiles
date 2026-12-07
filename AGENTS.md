@@ -4,7 +4,8 @@
 
 Applies to everything I read: chat, investigations, reports, issue and PR bodies, commits, plans, docs, and comments.
 
-- Write in plain language (ISO 24495-1:2023) for non-native English readers: specific, literal words without idioms or slang; short sentences with one main point; active voice that names who or what acts. Keep related conditions and consequences together.
+- Write in plain language (ISO 24495-1:2023) for non-native English readers. Use specific, literal words without idioms or slang. Give each sentence one main point, with at most 25 words and 15 to 20 as the aim. Use active voice that names who or what acts. Keep related conditions and consequences together.
+- Use one term for one concept, and state relationships with because, if, before, after.
 - Lead with the result. Include evidence, limitations, and decisions that affect my next step.
 - Verify each claim against code, data or a probe before you state it. Mark what you have not verified.
 - Skip filler, process narration, repeated summaries, and restating diffs. Discuss rejected options only when they explain a decision I need to make.
