@@ -12,6 +12,7 @@ brew "fnm"              # Node version manager
 brew "fzf"              # fuzzy finder
 brew "gh"               # GitHub CLI
 brew "git-delta"        # Git diff pager
+brew "gitleaks"         # secret scanner for the hnzl-agents pre-commit check
 brew "gleam"            # Gleam language
 brew "go"               # Go language
 brew "gopls"            # Go language server
