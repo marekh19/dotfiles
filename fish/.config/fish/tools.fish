@@ -17,7 +17,18 @@ end
 if command -q fzf
     fzf --fish | source
     set -gx FZF_DEFAULT_OPTS --multi
-    set -gx FZF_CTRL_R_OPTS --ansi
+
+    function fzf_history_plain
+        if set -l selected (builtin history -z --color=never |
+            command fzf --read0 --print0 --no-multi --scheme=history |
+            string split0)
+            commandline --replace -- "$selected"
+        end
+        commandline -f repaint
+    end
+
+    bind ctrl-r fzf_history_plain
+    bind -M insert ctrl-r fzf_history_plain
 end
 
 # System info on shell start
