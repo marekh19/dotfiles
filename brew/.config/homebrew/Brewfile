@@ -73,6 +73,7 @@ if OS.mac?
   cask "steipete/tap/codexbar", trusted: true  # AI usage in menu bar
   cask "discord"                        # chat
   cask "figma"                          # design tool
+  cask "fluidvoice"                     # free private Wispr Flow alternative
   cask "font-atkinson-hyperlegible"     # readable sans font
   cask "font-geist-mono"                # Vercel mono font
   cask "font-jetbrains-mono"            # terminal font
@@ -93,7 +94,6 @@ if OS.mac?
   cask "tailscale-app"                  # VPN
   cask "telegram"                       # Telegram desktop
   cask "vlc"                            # media player
-  cask "wispr-flow"                     # voice dictation
   cask "zen"                            # web browser
 end
 
