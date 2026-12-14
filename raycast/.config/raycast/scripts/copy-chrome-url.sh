@@ -5,8 +5,6 @@
 # @raycast.mode silent
 # @raycast.packageName Browser
 
-osascript <<'EOF'
-tell application "Google Chrome"
-    set the clipboard to URL of active tab of front window
-end tell
-EOF
+url=$(osascript -e 'tell application "Google Chrome" to get URL of active tab of front window') || exit 1
+printf '%s' "$url" | pbcopy
+echo "Copied URL"
