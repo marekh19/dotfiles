@@ -73,6 +73,7 @@ if OS.mac?
   cask "steipete/tap/codexbar", trusted: true  # AI usage in menu bar
   cask "discord"                        # chat
   cask "figma"                          # design tool
+  cask "finicky"                        # opens links in the right browser
   cask "fluidvoice"                     # free private Wispr Flow alternative
   cask "font-atkinson-hyperlegible"     # readable sans font
   cask "font-geist-mono"                # Vercel mono font
@@ -80,6 +81,7 @@ if OS.mac?
   cask "font-literata"                  # Serif font for easy reading
   cask "font-symbols-only-nerd-font"    # Nerd Font icons
   cask "ghostty"                        # terminal
+  cask "google-chrome"                  # web browser
   cask "grammarly-desktop"              # grammar checker
   cask "herdr-app"                      # herdr GUI
   cask "meetingbar"                     # next meeting in menu bar
