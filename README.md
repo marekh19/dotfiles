@@ -104,6 +104,18 @@ chsh -s (command -s fish)
   sudo --preserve-env=HOME /home/linuxbrew/.linuxbrew/bin/brew services start tailscale
   ```
 
+## Chrome extension
+
+`chrome/copy-url` copies the current tab URL on ⌘⇧C or a click on its icon,
+and shows a short "URL copied" toast. To install it:
+
+1. Open `chrome://extensions`, turn on **Developer mode** and click **Load
+   unpacked**. Pick `~/dotfiles/chrome/copy-url`.
+2. Open `chrome://extensions/shortcuts` and set ⌘⇧C for **Copy Tab URL**.
+   Chrome skips the suggested key because Inspect already uses it.
+
+After editing the extension, click its reload button in `chrome://extensions`.
+
 ## Theming
 
 Run `theme <name>` in Fish to switch the color theme of every tool. Run `theme`
