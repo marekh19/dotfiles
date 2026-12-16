@@ -16,6 +16,7 @@ fish/.config/fish/conf.d/fish_frozen_theme.fish
 
 # lazygit
 **/lazygit/state.yml
+**/lazygit/state.yml.lock
 **/lazygit/github_pull_requests.json
 
 # Herdr app: files the app writes into every mod folder
