@@ -104,6 +104,7 @@ export default {
         "*.aws.amazon.com/*",
         "*.doppler.com/*",
         "*apify.com*",
+        "*apify.dev*",
         "*notion.so/*",
         "*notion.com/*",
         "*sentry.io/*",
