@@ -111,6 +111,8 @@ export default {
         "*grafana.net/*",
         "*mixpanel.com/*",
         "*zenhub.com/*",
+        "*claude.ai/*",
+        "*claude.com/*",
 
         // Slack links that couldn't become deep links (e.g. sign-in, OAuth)
         "slack.com/*",
